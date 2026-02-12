@@ -1,0 +1,839 @@
+.client-dashboard {
+  max-width: 1400px;
+}
+
+/* Financial Overview Card */
+.financial-overview-card {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 20px rgba(30, 58, 138, 0.2);
+}
+
+.financial-header h3 {
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.financial-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.financial-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.financial-item.wide {
+  grid-column: 1 / -1;
+}
+
+.financial-label {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.financial-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+}
+
+.budget-progress-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.budget-progress-bar {
+  flex: 1;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.budget-progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.budget-percentage {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  min-width: 50px;
+  text-align: right;
+}
+
+/* Client Main Grid */
+.client-main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.client-projects-card {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+/* Scrollbar Styling */
+.client-projects-card::-webkit-scrollbar {
+  width: 6px;
+}
+
+.client-projects-card::-webkit-scrollbar-track {
+  background: #f3f4f6;
+  border-radius: 10px;
+}
+
+.client-projects-card::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 10px;
+}
+
+.client-projects-card::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Projects List Client */
+.projects-list-client {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+.project-card-client {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.project-card-client:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #3b82f6;
+}
+
+.project-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.project-card-header h5 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 6px 0;
+}
+
+.project-description {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.project-progress-section {
+  margin-bottom: 16px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.progress-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.project-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.meta-item svg {
+  flex-shrink: 0;
+  color: #9ca3af;
+}
+
+.project-team {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #374151;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.project-team svg {
+  color: #3b82f6;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Consultants List */
+.consultants-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.consultant-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.consultant-card:hover {
+  background: #f3f4f6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.consultant-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  color: #3b82f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.consultant-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.consultant-info h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 4px 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.consultant-role {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 2px 0;
+}
+
+.consultant-experience {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Milestones Timeline */
+.milestones-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  padding-left: 30px;
+}
+
+.milestones-timeline::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  bottom: 12px;
+  width: 2px;
+  background: linear-gradient(to bottom, #10b981, #3b82f6, #e5e7eb);
+}
+
+.milestone-item {
+  display: flex;
+  gap: 16px;
+  position: relative;
+}
+
+.milestone-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: absolute;
+  left: -30px;
+  background: white;
+  border: 3px solid;
+  z-index: 1;
+}
+
+.milestone-item.completed .milestone-icon {
+  border-color: #10b981;
+  color: #10b981;
+  background: #d1fae5;
+}
+
+.milestone-item.current .milestone-icon {
+  border-color: #3b82f6;
+  color: #3b82f6;
+  background: #dbeafe;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.milestone-item.upcoming .milestone-icon {
+  border-color: #e5e7eb;
+  color: #9ca3af;
+  background: white;
+}
+
+.milestone-content {
+  flex: 1;
+  padding: 12px 16px;
+  background: #f9fafb;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  min-width: 0;
+}
+
+.milestone-item.current .milestone-content {
+  background: #eff6ff;
+  border-color: #3b82f6;
+}
+
+.milestone-content h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 4px 0;
+}
+
+.milestone-content p {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 6px 0;
+  line-height: 1.4;
+}
+
+.milestone-date {
+  font-size: 12px;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+/* Reports Grid */
+.reports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.report-card {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.report-card:hover {
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #3b82f6;
+}
+
+.report-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  color: #3b82f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.report-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.report-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.report-info p {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0 0 8px 0;
+}
+
+.download-btn {
+  padding: 6px 14px;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: fit-content;
+}
+
+.download-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* Responsive Design */
+
+/* Tablet (1200px and below) */
+@media (max-width: 1200px) {
+  .client-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .client-projects-card {
+    max-height: none;
+  }
+
+  .financial-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet Portrait (768px and below) */
+@media (max-width: 768px) {
+  .dashboard-header h1 {
+    font-size: 24px;
+  }
+
+  .dashboard-header p {
+    font-size: 14px;
+  }
+
+  /* Stats Grid */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .stat-card {
+    padding: 16px;
+  }
+
+  .stat-value {
+    font-size: 24px;
+  }
+
+  /* Financial Overview */
+  .financial-overview-card {
+    padding: 20px;
+  }
+
+  .financial-content {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .financial-item.wide {
+    grid-column: 1;
+  }
+
+  .financial-value {
+    font-size: 24px;
+  }
+
+  /* Projects */
+  .project-card-client {
+    padding: 16px;
+  }
+
+  .project-card-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .project-meta-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  /* Reports */
+  .reports-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Milestones */
+  .milestones-timeline {
+    padding-left: 24px;
+  }
+
+  .milestone-icon {
+    left: -24px;
+    width: 28px;
+    height: 28px;
+  }
+
+  .milestone-content {
+    padding: 10px 14px;
+  }
+
+  .milestone-content h4 {
+    font-size: 14px;
+  }
+
+  .milestone-content p {
+    font-size: 12px;
+  }
+
+  /* Consultants */
+  .consultant-card {
+    padding: 12px;
+  }
+
+  .consultant-avatar {
+    width: 40px;
+    height: 40px;
+  }
+
+  .consultant-info h4 {
+    font-size: 14px;
+  }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+  /* Main Container */
+  .client-dashboard {
+    padding: 0;
+  }
+
+  /* Header */
+  .dashboard-header {
+    margin-bottom: 20px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 20px;
+  }
+
+  .dashboard-header p {
+    font-size: 13px;
+  }
+
+  /* Stats Grid - Stack to Single Column */
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 14px;
+  }
+
+  .stat-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .stat-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .stat-label {
+    font-size: 13px;
+  }
+
+  .stat-value {
+    font-size: 22px;
+  }
+
+  .stat-trend {
+    font-size: 12px;
+  }
+
+  /* Financial Overview */
+  .financial-overview-card {
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+
+  .financial-header h3 {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+
+  .financial-label {
+    font-size: 11px;
+  }
+
+  .financial-value {
+    font-size: 20px;
+  }
+
+  .budget-progress-bar {
+    height: 10px;
+  }
+
+  .budget-percentage {
+    font-size: 14px;
+    min-width: 45px;
+  }
+
+  /* Dashboard Cards */
+  .dashboard-card {
+    margin-bottom: 16px;
+  }
+
+  .card-header h3 {
+    font-size: 16px;
+  }
+
+  /* Accordion */
+  .assignment-accordion-header {
+    padding: 12px 14px;
+  }
+
+  .assignment-info h4 {
+    font-size: 14px;
+  }
+
+  .assignment-meta {
+    font-size: 12px;
+  }
+
+  .status-badge {
+    font-size: 10px;
+    padding: 4px 10px;
+  }
+
+  /* Projects */
+  .projects-list-client {
+    padding: 12px 14px;
+    gap: 12px;
+  }
+
+  .project-card-client {
+    padding: 14px;
+  }
+
+  .project-card-header h5 {
+    font-size: 14px;
+  }
+
+  .project-description {
+    font-size: 12px;
+  }
+
+  .status-badge-small {
+    font-size: 10px;
+    padding: 3px 8px;
+  }
+
+  .progress-label {
+    font-size: 11px;
+  }
+
+  .progress-percent {
+    font-size: 13px;
+  }
+
+  .progress-bar-container {
+    height: 6px;
+  }
+
+  .meta-item {
+    font-size: 12px;
+  }
+
+  .project-team {
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+
+  /* Consultants */
+  .consultant-card {
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .consultant-avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .consultant-avatar svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .consultant-info h4 {
+    font-size: 13px;
+  }
+
+  .consultant-role {
+    font-size: 12px;
+  }
+
+  .consultant-experience {
+    font-size: 11px;
+  }
+
+  /* Milestones */
+  .milestones-timeline {
+    padding-left: 20px;
+  }
+
+  .milestones-timeline::before {
+    left: 10px;
+  }
+
+  .milestone-icon {
+    left: -20px;
+    width: 24px;
+    height: 24px;
+    border-width: 2px;
+  }
+
+  .milestone-icon svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .milestone-content {
+    padding: 8px 12px;
+  }
+
+  .milestone-content h4 {
+    font-size: 13px;
+  }
+
+  .milestone-content p {
+    font-size: 11px;
+  }
+
+  .milestone-date {
+    font-size: 10px;
+  }
+
+  /* Reports */
+  .reports-grid {
+    gap: 12px;
+  }
+
+  .report-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .report-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .report-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .report-info h4 {
+    font-size: 13px;
+  }
+
+  .report-info p {
+    font-size: 11px;
+  }
+
+  .download-btn {
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+}
+
+/* Extra Small Mobile (360px and below) */
+@media (max-width: 360px) {
+  .dashboard-header h1 {
+    font-size: 18px;
+  }
+
+  .stat-value {
+    font-size: 20px;
+  }
+
+  .financial-value {
+    font-size: 18px;
+  }
+
+  .assignment-info h4 {
+    font-size: 13px;
+  }
+
+  .project-card-header h5 {
+    font-size: 13px;
+  }
+
+  .consultant-info h4 {
+    font-size: 12px;
+  }
+
+  .milestone-content h4 {
+    font-size: 12px;
+  }
+}

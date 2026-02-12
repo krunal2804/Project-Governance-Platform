@@ -1,0 +1,636 @@
+/* Consultant Dashboard Specific Styles */
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Assignments Accordion */
+.assignments-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.assignment-accordion-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.assignment-accordion-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.assignment-accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  cursor: pointer;
+  background: #f9fafb;
+  transition: background 0.2s ease;
+}
+
+.assignment-accordion-header:hover {
+  background: #f3f4f6;
+}
+
+.assignment-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.chevron-icon {
+  color: #6b7280;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.assignment-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 4px 0;
+}
+
+.assignment-meta {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.assignment-accordion-content {
+  padding: 0;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 1000px;
+  }
+}
+
+.projects-list-consultant {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 20px;
+  background: white;
+}
+
+.project-item-consultant {
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.project-item-consultant:hover {
+  background: #f3f4f6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.project-header-consultant {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.project-title-section {
+  flex: 1;
+}
+
+.project-title-section h5 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 4px 0;
+}
+
+.project-description {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.project-progress-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  min-width: 80px;
+}
+
+.progress-percent {
+  font-size: 14px;
+  font-weight: 700;
+  color: #3b82f6;
+}
+
+.progress-bar-mini {
+  width: 80px;
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.project-footer-consultant {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.project-dates {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.status-badge-small {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge-small.in_progress {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-badge-small.completed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge-small.planning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.no-projects-message,
+.no-assignments-message {
+  text-align: center;
+  padding: 40px 20px;
+  color: #9ca3af;
+}
+
+.no-assignments-message svg {
+  opacity: 0.3;
+  margin-bottom: 12px;
+}
+
+.no-assignments-message h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #6b7280;
+  margin: 0 0 6px 0;
+}
+
+.no-assignments-message p,
+.no-projects-message p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+/* Tasks List */
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.task-item.current {
+  background: #eff6ff;
+  border-color: #3b82f6;
+}
+
+.task-item.completed {
+  background: #f0fdf4;
+  border-color: #d1fae5;
+}
+
+.task-item.skipped {
+  background: #fef3c7;
+  border-color: #fde68a;
+}
+
+.task-checkbox-section {
+  display: flex;
+  align-items: center;
+  padding-top: 2px;
+}
+
+.task-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #3b82f6;
+}
+
+.task-lock {
+  width: 20px;
+  height: 20px;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-content {
+  flex: 1;
+}
+
+.task-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+  margin: 0 0 6px 0;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.current-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.skip-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.skipped-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  background: #f59e0b;
+  color: white;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.skip-reason {
+  font-size: 12px;
+  color: #6b7280;
+  font-style: italic;
+  margin: 0;
+}
+
+.skip-btn {
+  padding: 6px 14px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.skip-btn:hover {
+  background: #fecaca;
+}
+
+.completed-icon {
+  color: #10b981;
+  flex-shrink: 0;
+}
+
+/* Skip Modal */
+.skip-modal {
+  max-width: 500px;
+}
+
+.modal-body {
+  padding: 24px 30px;
+}
+
+.skip-modal-description {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 20px 0;
+  line-height: 1.6;
+}
+
+.skip-reason-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: all 0.3s ease;
+}
+
+.skip-reason-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 20px 30px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Announcements List */
+.announcements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.announcement-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.announcement-item:hover {
+  background: #f3f4f6;
+}
+
+.announcement-priority {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.announcement-priority.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.announcement-priority.medium {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.announcement-priority.low {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.announcement-content {
+  flex: 1;
+}
+
+.announcement-content h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 4px 0;
+}
+
+.announcement-content p {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 6px 0;
+  line-height: 1.4;
+}
+
+.announcement-time {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .assignment-accordion-header {
+    padding: 12px 16px;
+  }
+
+  .assignment-info h4 {
+    font-size: 14px;
+  }
+
+  .project-header-consultant {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .project-progress-section {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+}
+
+/* Consultant Side-by-Side Layout */
+.consultant-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.consultant-bottom-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Selected Project Highlight */
+.project-item-consultant {
+  cursor: pointer;
+}
+
+.project-item-consultant.selected {
+  background: #eff6ff;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.project-item-consultant.selected:hover {
+  background: #dbeafe;
+}
+
+/* Selected Project Name in Header */
+.selected-project-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #3b82f6;
+  margin-left: 4px;
+}
+
+/* No Project Selected Message */
+.no-project-selected {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  color: #9ca3af;
+  min-height: 300px;
+}
+
+.no-project-selected svg {
+  opacity: 0.3;
+  margin-bottom: 16px;
+}
+
+.no-project-selected h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #6b7280;
+  margin: 0 0 6px 0;
+}
+
+.no-project-selected p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+/* Team Members List */
+.team-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.team-member-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.team-member-item:hover {
+  background: #f3f4f6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.member-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  color: #3b82f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.member-info {
+  flex: 1;
+}
+
+.member-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 4px 0;
+}
+
+.member-info p {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 2px 0;
+}
+
+.member-experience {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.no-team-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+  color: #9ca3af;
+}
+
+.no-team-message svg {
+  opacity: 0.3;
+  margin-bottom: 12px;
+}
+
+.no-team-message p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Responsive Design for Consultant Dashboard */
+@media (max-width: 1200px) {
+  .consultant-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .consultant-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .consultant-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .consultant-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
